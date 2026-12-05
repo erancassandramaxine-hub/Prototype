@@ -1,0 +1,142 @@
+[
+  {
+    "id": "home",
+    "title": "DA official portal",
+    "url": "https://www.da.gov.ph/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-accreditation",
+    "title": "Accreditation, Licensing, Registration & Other Related Services",
+    "url": "https://www.da.gov.ph/services/accreditation-licensing-registration-other-related-services/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-agribusiness",
+    "title": "Agribusiness and Marketing Assistance",
+    "url": "https://www.da.gov.ph/services/agribusiness-and-marketing-assistance/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-credit",
+    "title": "Agricultural Credit and Financing Programs",
+    "url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-information",
+    "title": "Agriculture and Fisheries Information Services",
+    "url": "https://www.da.gov.ph/services/agriculture-and-fisheries-information-services/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-soils",
+    "title": "Soils and Water Services",
+    "url": "https://www.da.gov.ph/services/soils-and-water-services/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-projects",
+    "title": "Special Projects Coordination & Management Assistance",
+    "url": "https://www.da.gov.ph/services/special-programs-project-coordination-management/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "service-training",
+    "title": "Training and Extension Services",
+    "url": "https://www.da.gov.ph/services/training-and-extension-services/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "about-mandate",
+    "title": "Mandate",
+    "url": "https://www.da.gov.ph/about-us/mandate/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "about-history",
+    "title": "History",
+    "url": "https://www.da.gov.ph/about-us/history/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "publications",
+    "title": "Publications",
+    "url": "https://www.da.gov.ph/media-resources/publications/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "downloads",
+    "title": "Downloadable Forms",
+    "url": "https://www.da.gov.ph/downloadable-forms/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "contact",
+    "title": "Contact Us",
+    "url": "https://www.da.gov.ph/contact-us/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "transparency",
+    "title": "Transparency",
+    "url": "https://www.da.gov.ph/transparency/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news",
+    "title": "Press Releases",
+    "url": "https://www.da.gov.ph/media-resources/press-releases/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news-slower-food-prices-temper-inflation-ease-burden-on-poor",
+    "title": "Slower food prices temper inflation, ease burden on poor",
+    "url": "https://www.da.gov.ph/slower-food-prices-temper-inflation-ease-burden-on-poor/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news-nmis-seizes-124-kilos-of-meat-in-cebu-market-inspections",
+    "title": "NMIS seizes 124 kilos of meat in Cebu market inspections",
+    "url": "https://www.da.gov.ph/nmis-seizes-124-kilos-of-meat-in-cebu-market-inspections/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news-pantabangan-dam-fish-project-to-create-1-000-jobs-boost-supply",
+    "title": "Pantabangan dam fish project to create 1,000 jobs, boost supply",
+    "url": "https://www.da.gov.ph/pantabangan-dam-fish-project-to-create-1000-jobs-boost-supply/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news-da-warns-against-price-increases-aims-to-keep-food-prices-stable-during-christmas-new-year",
+    "title": "DA warns against price increases, aims to keep food prices stable during Christmas, New Year",
+    "url": "https://www.da.gov.ph/da-warns-against-price-increases-aims-to-keep-food-prices-stable-during-christmas-new-year/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  },
+  {
+    "id": "news-da-secures-p336-9m-for-hog-poultry-raisers-hit-by-animal-diseases",
+    "title": "DA secures P336.9M for hog, poultry raisers hit by animal diseases",
+    "url": "https://www.da.gov.ph/da-secures-p336-9m-for-hog-poultry-raisers-hit-by-animal-diseases/",
+    "collectedAt": "2026-12-05",
+    "status": "retrieved"
+  }
+]

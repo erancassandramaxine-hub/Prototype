@@ -1,0 +1,14 @@
+{
+  "sourceFile": "../DA_HCI_Final_Revised (2).docx",
+  "studyTitle": "Usability and Web Accessibility Evaluation of the Department of Agriculture Official Website Using WCAG 2.1 and Nielsen’s Ten Usability Heuristics",
+  "studyDate": "December 2026",
+  "eligibleAdults": 30,
+  "groups": {"IT professionals": 10, "Persons with disabilities": 10, "General users": 10},
+  "numericRatings": 1370,
+  "notObservedRatings": 130,
+  "overallMean": 4.79,
+  "lowestItem": {"number": 22, "mean": 4.56, "topic": "Identifying links that open files before activation"},
+  "heuristicMeans": {"Visibility of System Status": 4.90, "Match Between the System and the Real World": 4.79, "User Control and Freedom": 4.68, "Consistency and Standards": 4.68, "Error Prevention": 4.64, "Recognition Rather Than Recall": 4.80, "Flexibility and Efficiency of Use": 4.83, "Aesthetic and Minimalist Design": 4.89, "Help Users Recognize Diagnose and Recover from Errors": 4.79, "Help and Documentation": 4.88},
+  "originalAudit": {"pass": 9, "partial": 1, "fail": 4, "notTested": 64, "totalChecklistEntries": 78},
+  "limitations": ["Aggregate values are transcribed from the supplied study; its raw survey workbook is not present in this workspace.", "No new participant testing was conducted.", "No before-and-after task timing or participant success-rate claims are made.", "Automated prototype checks do not establish full WCAG conformance."]
+}

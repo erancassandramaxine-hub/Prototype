@@ -1,0 +1,30 @@
+﻿[
+    {
+        "url":  "https://www.da.gov.ph/services/agribusiness-and-marketing-assistance/",
+        "statusCode":  200,
+        "contentType":  "text/html; charset=UTF-8",
+        "bytes":  null,
+        "verifiedAt":  "2026-12-05"
+    },
+    {
+        "url":  "https://www.da.gov.ph/media-resources/publications/",
+        "statusCode":  200,
+        "contentType":  "text/html; charset=UTF-8",
+        "bytes":  null,
+        "verifiedAt":  "2026-12-05"
+    },
+    {
+        "url":  "https://www.da.gov.ph/contact-us/",
+        "statusCode":  200,
+        "contentType":  "text/html; charset=UTF-8",
+        "bytes":  null,
+        "verifiedAt":  "2026-12-05"
+    },
+    {
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2022/07/Climate-Resilient-Agriculture-CRA-for-Lowland-Ecosystem-06.02.22-final.pdf",
+        "statusCode":  200,
+        "contentType":  "application/pdf",
+        "bytes":  "7869412",
+        "verifiedAt":  "2026-12-05"
+    }
+]

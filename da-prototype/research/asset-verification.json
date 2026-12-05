@@ -1,0 +1,7 @@
+{
+  "verifiedAt": "2026-12-05",
+  "imageCount": 16,
+  "validImageSignatures": 16,
+  "validWoff2Fonts": 2,
+  "decoding": "All downloaded JPEG/PNG images independently decoded successfully with System.Drawing.Image; widths and heights verified."
+}

@@ -1,0 +1,32 @@
+﻿[
+    {
+        "id":  "slower-food-prices-temper-inflation-ease-burden-on-poor",
+        "image":  "news-food-prices.png",
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2026/08/rice-corn-fish-vegetables-.png",
+        "sourceUrl":  "https://www.da.gov.ph/slower-food-prices-temper-inflation-ease-burden-on-poor/"
+    },
+    {
+        "id":  "nmis-seizes-124-kilos-of-meat-in-cebu-market-inspections",
+        "image":  "news-meat-inspection.jpg",
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2026/12/NMIS-seizes-124-kilos-of-meat-in-Cebu-market-inspections.jpg",
+        "sourceUrl":  "https://www.da.gov.ph/nmis-seizes-124-kilos-of-meat-in-cebu-market-inspections/"
+    },
+    {
+        "id":  "pantabangan-dam-fish-project-to-create-1-000-jobs-boost-supply",
+        "image":  "event-fish.jpg",
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2026/12/Pantabangan-dam-fish-project-to-create-1000-jobs-boost-supply-1024x682.jpg",
+        "sourceUrl":  "https://www.da.gov.ph/pantabangan-dam-fish-project-to-create-1000-jobs-boost-supply/"
+    },
+    {
+        "id":  "da-warns-against-price-increases-aims-to-keep-food-prices-stable-during-christmas-new-year",
+        "image":  "news-holiday-prices.jpg",
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2026/12/DA-warns-against-price-increases-aims-to-keep-food-prices-stable-during-Christmas-New-Year-1024x768.jpg",
+        "sourceUrl":  "https://www.da.gov.ph/da-warns-against-price-increases-aims-to-keep-food-prices-stable-during-christmas-new-year/"
+    },
+    {
+        "id":  "da-secures-p336-9m-for-hog-poultry-raisers-hit-by-animal-diseases",
+        "image":  "news-livestock.png",
+        "url":  "https://www.da.gov.ph/wp-content/uploads/2026/12/DA-secures-P336.9M-for-hog-poultry-raisers-hit-by-animal-diseases-December-1.png",
+        "sourceUrl":  "https://www.da.gov.ph/da-secures-p336-9m-for-hog-poultry-raisers-hit-by-animal-diseases/"
+    }
+]

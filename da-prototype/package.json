@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.65.2"
+  },
+  "name": "da-portal-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs dist 4173",
+    "build:data": "node scripts/build-content.mjs",
+    "test": "node scripts/verify.mjs",
+    "audit": "node scripts/audit.mjs",
+    "screenshots": "node scripts/capture.mjs",
+    "screenshots:original": "node scripts/capture.mjs --original",
+    "gallery:assemble": "node scripts/assemble-gallery.mjs"
+  }
+}

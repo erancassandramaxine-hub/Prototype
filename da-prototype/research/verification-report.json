@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-05",
+  "environment": "Headless installed Chrome via Playwright",
+  "checks": [
+    {
+      "name": "Keyboard skip link focuses main content without changing routes",
+      "status": "passed"
+    },
+    {
+      "name": "Homepage, source data and named search",
+      "status": "passed"
+    },
+    {
+      "name": "Study task T1: locate agribusiness assistance",
+      "status": "passed"
+    },
+    {
+      "name": "Service filter reset restores all seven services",
+      "status": "passed"
+    },
+    {
+      "name": "Study task T2: exact climate-resilient lowland PDF",
+      "status": "passed"
+    },
+    {
+      "name": "Resource formats and forms filter",
+      "status": "passed"
+    },
+    {
+      "name": "Office search and type filter",
+      "status": "passed"
+    },
+    {
+      "name": "Named header search and no-results recovery",
+      "status": "passed"
+    },
+    {
+      "name": "Study task T3: purpose-specific document contact",
+      "status": "passed"
+    },
+    {
+      "name": "Contact errors, correction, review and edit without transmission",
+      "status": "passed"
+    },
+    {
+      "name": "Accessible notice name, Escape and focus return",
+      "status": "passed"
+    },
+    {
+      "name": "Mobile navigation opens, navigates and closes",
+      "status": "passed"
+    },
+    {
+      "name": "404 recovery links",
+      "status": "passed"
+    },
+    {
+      "name": "Eight selected gallery comparisons with before on left and redesign on right",
+      "status": "passed"
+    },
+    {
+      "name": "Gallery images load and mobile keeps the comparison order",
+      "status": "passed"
+    },
+    {
+      "name": "No uncaught browser script errors",
+      "status": "passed"
+    }
+  ],
+  "passed": 16,
+  "failed": 0
+}

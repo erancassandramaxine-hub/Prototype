@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-05",
+  "scope": "Automated WCAG 2.1 A/AA tagged checks with axe-core; incomplete/manual checks require review.",
+  "runs": [
+    {
+      "url": "/",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "url": "/services",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "/services/agribusiness",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "/resources",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 2
+    },
+    {
+      "url": "/resources?tab=forms",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 2
+    },
+    {
+      "url": "/offices",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "url": "/contact",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "url": "/transparency",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "/laws",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "/news",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "/search?q=climate",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "url": "gallery",
+      "device": "desktop",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "url": "gallery",
+      "device": "mobile",
+      "violations": [],
+      "incomplete": 1
+    }
+  ]
+}

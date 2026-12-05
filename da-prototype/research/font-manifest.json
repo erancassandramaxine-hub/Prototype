@@ -1,0 +1,16 @@
+﻿[
+    {
+        "family":  "DM Sans",
+        "file":  "fonts/dm-sans-latin.woff2",
+        "url":  "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+        "sourceUrl":  "https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000\u0026family=Manrope:wght@200..800\u0026display=swap",
+        "license":  "SIL Open Font License; source Google Fonts"
+    },
+    {
+        "family":  "Manrope",
+        "file":  "fonts/manrope-latin.woff2",
+        "url":  "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+        "sourceUrl":  "https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000\u0026family=Manrope:wght@200..800\u0026display=swap",
+        "license":  "SIL Open Font License; source Google Fonts"
+    }
+]

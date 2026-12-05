@@ -1,0 +1,86 @@
+﻿[
+    {
+        "id":  "service-accreditation",
+        "title":  "Accreditation, Licensing, Registration \u0026 Other Related Services",
+        "url":  "https://www.da.gov.ph/services/accreditation-licensing-registration-other-related-services/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-agribusiness",
+        "title":  "Agribusiness and Marketing Assistance",
+        "url":  "https://www.da.gov.ph/services/agribusiness-and-marketing-assistance/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-credit",
+        "title":  "Agricultural Credit and Financing Programs",
+        "url":  "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-information",
+        "title":  "Agriculture and Fisheries Information Services",
+        "url":  "https://www.da.gov.ph/services/agriculture-and-fisheries-information-services/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-soils",
+        "title":  "Soils and Water Services",
+        "url":  "https://www.da.gov.ph/services/soils-and-water-services/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-projects",
+        "title":  "Special Projects Coordination \u0026 Management Assistance",
+        "url":  "https://www.da.gov.ph/services/special-programs-project-coordination-management/",
+        "downloaded":  true
+    },
+    {
+        "id":  "service-training",
+        "title":  "Training and Extension Services",
+        "url":  "https://www.da.gov.ph/services/training-and-extension-services/",
+        "downloaded":  true
+    },
+    {
+        "id":  "about-mandate",
+        "title":  "Mandate",
+        "url":  "https://www.da.gov.ph/about-us/mandate/",
+        "downloaded":  true
+    },
+    {
+        "id":  "about-history",
+        "title":  "History",
+        "url":  "https://www.da.gov.ph/about-us/history/",
+        "downloaded":  true
+    },
+    {
+        "id":  "publications",
+        "title":  "Publications",
+        "url":  "https://www.da.gov.ph/media-resources/publications/",
+        "downloaded":  true
+    },
+    {
+        "id":  "downloads",
+        "title":  "Downloadable Forms",
+        "url":  "https://www.da.gov.ph/downloadable-forms/",
+        "downloaded":  true
+    },
+    {
+        "id":  "contact",
+        "title":  "Contact Us",
+        "url":  "https://www.da.gov.ph/contact-us/",
+        "downloaded":  true
+    },
+    {
+        "id":  "transparency",
+        "title":  "Transparency",
+        "url":  "https://www.da.gov.ph/transparency/",
+        "downloaded":  true
+    },
+    {
+        "id":  "news",
+        "title":  "Press Releases",
+        "url":  "https://www.da.gov.ph/media-resources/press-releases/",
+        "downloaded":  true
+    }
+]
